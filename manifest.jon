@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Davi Futuristic Extension",
+    "version": "1.0",
+    "description": "Extensão futurista personalizada por Davi.",
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Davi Futurista"
+    },
+    "icons": {
+        "128": "icon.png"
+    }
+}
